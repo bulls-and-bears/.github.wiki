@@ -1,4 +1,4 @@
-__🎶 Java Code Convention__
+### 🎶 Java Code Convention
 
 [네이버 자바 컨벤션](https://naver.github.io/hackday-conventions-java) 을 따른다.
 
@@ -8,7 +8,7 @@ __🎶 Java Code Convention__
 
 <br/>
 
-__🎶 Clean Code__
+### 🎶 Clean Code
 
 [우아한테크코스 클린코드 원칙](https://github.com/woowacourse/woowacourse-docs/blob/main/cleancode/pr_checklist.md) 을 따른다.
 
